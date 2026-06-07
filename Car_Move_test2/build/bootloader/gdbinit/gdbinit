@@ -1,0 +1,2 @@
+source D:/Temp/04_uart/build/bootloader/gdbinit/symbols
+source D:/Temp/04_uart/build/bootloader/gdbinit/connect

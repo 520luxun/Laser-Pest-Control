@@ -1,0 +1,29 @@
+{
+  "C_Cpp.intelliSenseEngine": "Tag Parser",
+  "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
+  "idf.adapterTargetName": "esp32s3",
+  "idf.openOcdConfigs": [
+    "board/esp32s3-builtin.cfg"
+  ],
+  "idf.portWin": "COM5",
+  "idf.flashType": "UART",
+  "files.associations": {
+    "key.h": "c",
+    "led.h": "c",
+    "freertos.h": "c",
+    "usart.h": "c",
+    "uart.h": "c",
+    "gpio.h": "c",
+    "uart_select.h": "c"
+  },
+  "idf.currentSetup": "D:/Espressif/frameworks/esp-idf-v5.4.4/",
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32s3"
+  },
+  "clangd.path": "D:\\keil5code\\ESP32S3\\ESPSoftware\\Espressif\\tools\\esp-clang\\16.0.1-fe4f10a809\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=d:\\Codex\\Car\\04_uart\\build"
+  ]
+}

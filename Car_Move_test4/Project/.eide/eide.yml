@@ -1,0 +1,297 @@
+version: "4.1"
+name: project
+type: ARM
+deviceName: null
+packDir: .pack/Keil/STM32F4xx_DFP.2.14.0
+srcDirs: []
+virtualFolder:
+  name: <virtual_root>
+  files: []
+  folders:
+    - name: USER
+      files:
+        - path: ../1-3/USER/main.c
+        - path: ../1-3/USER/stm32f4xx_it.c
+        - path: ../1-3/USER/system_stm32f4xx.c
+        - path: ../1-3/USER/uart_bridge.c
+        - path: ../1-3/USER/servo.c
+        - path: ../1-3/USER/pid.c
+        - path: ../1-3/USER/kalman.c
+        - path: ../1-3/USER/protocol.c
+        - path: ../1-3/USER/tracker.c
+        - path: ../1-3/USER/ov5640.c
+        - path: ../1-3/USER/blob_tracker.c
+        - path: ../1-3/USER/watchdog.c
+        - path: ../1-3/USER/error.c
+      folders: []
+    - name: CORE
+      files:
+        - path: ../1-3/CORE/startup_stm32f40_41xxx.s
+      folders: []
+    - name: FWLIB
+      files:
+        - path: ../1-3/FWLIB/src/misc.c
+        - path: ../1-3/FWLIB/src/stm32f4xx_adc.c
+        - path: ../1-3/FWLIB/src/stm32f4xx_can.c
+        - path: ../1-3/FWLIB/src/stm32f4xx_crc.c
+        - path: ../1-3/FWLIB/src/stm32f4xx_cryp.c
+        - path: ../1-3/FWLIB/src/stm32f4xx_cryp_aes.c
+        - path: ../1-3/FWLIB/src/stm32f4xx_cryp_des.c
+        - path: ../1-3/FWLIB/src/stm32f4xx_cryp_tdes.c
+        - path: ../1-3/FWLIB/src/stm32f4xx_dac.c
+        - path: ../1-3/FWLIB/src/stm32f4xx_dbgmcu.c
+        - path: ../1-3/FWLIB/src/stm32f4xx_dcmi.c
+        - path: ../1-3/FWLIB/src/stm32f4xx_dma.c
+        - path: ../1-3/FWLIB/src/stm32f4xx_dma2d.c
+        - path: ../1-3/FWLIB/src/stm32f4xx_exti.c
+        - path: ../1-3/FWLIB/src/stm32f4xx_flash.c
+        - path: ../1-3/FWLIB/src/stm32f4xx_flash_ramfunc.c
+        - path: ../1-3/FWLIB/src/stm32f4xx_fsmc.c
+        - path: ../1-3/FWLIB/src/stm32f4xx_gpio.c
+        - path: ../1-3/FWLIB/src/stm32f4xx_hash.c
+        - path: ../1-3/FWLIB/src/stm32f4xx_hash_md5.c
+        - path: ../1-3/FWLIB/src/stm32f4xx_hash_sha1.c
+        - path: ../1-3/FWLIB/src/stm32f4xx_i2c.c
+        - path: ../1-3/FWLIB/src/stm32f4xx_iwdg.c
+        - path: ../1-3/FWLIB/src/stm32f4xx_ltdc.c
+        - path: ../1-3/FWLIB/src/stm32f4xx_pwr.c
+        - path: ../1-3/FWLIB/src/stm32f4xx_rcc.c
+        - path: ../1-3/FWLIB/src/stm32f4xx_rng.c
+        - path: ../1-3/FWLIB/src/stm32f4xx_rtc.c
+        - path: ../1-3/FWLIB/src/stm32f4xx_sai.c
+        - path: ../1-3/FWLIB/src/stm32f4xx_sdio.c
+        - path: ../1-3/FWLIB/src/stm32f4xx_spi.c
+        - path: ../1-3/FWLIB/src/stm32f4xx_syscfg.c
+        - path: ../1-3/FWLIB/src/stm32f4xx_tim.c
+        - path: ../1-3/FWLIB/src/stm32f4xx_usart.c
+        - path: ../1-3/FWLIB/src/stm32f4xx_wwdg.c
+      folders:
+        - name: INC
+          files:
+            - path: ../1-3/FWLIB/inc/misc.h
+            - path: ../1-3/FWLIB/inc/stm32f4xx_adc.h
+            - path: ../1-3/FWLIB/inc/stm32f4xx_can.h
+            - path: ../1-3/FWLIB/inc/stm32f4xx_crc.h
+            - path: ../1-3/FWLIB/inc/stm32f4xx_cryp.h
+            - path: ../1-3/FWLIB/inc/stm32f4xx_dac.h
+            - path: ../1-3/FWLIB/inc/stm32f4xx_dbgmcu.h
+            - path: ../1-3/FWLIB/inc/stm32f4xx_dcmi.h
+            - path: ../1-3/FWLIB/inc/stm32f4xx_dma.h
+            - path: ../1-3/FWLIB/inc/stm32f4xx_dma2d.h
+            - path: ../1-3/FWLIB/inc/stm32f4xx_exti.h
+            - path: ../1-3/FWLIB/inc/stm32f4xx_flash.h
+            - path: ../1-3/FWLIB/inc/stm32f4xx_flash_ramfunc.h
+            - path: ../1-3/FWLIB/inc/stm32f4xx_fmc.h
+            - path: ../1-3/FWLIB/inc/stm32f4xx_fsmc.h
+            - path: ../1-3/FWLIB/inc/stm32f4xx_gpio.h
+            - path: ../1-3/FWLIB/inc/stm32f4xx_hash.h
+            - path: ../1-3/FWLIB/inc/stm32f4xx_i2c.h
+            - path: ../1-3/FWLIB/inc/stm32f4xx_iwdg.h
+            - path: ../1-3/FWLIB/inc/stm32f4xx_ltdc.h
+            - path: ../1-3/FWLIB/inc/stm32f4xx_pwr.h
+            - path: ../1-3/FWLIB/inc/stm32f4xx_rcc.h
+            - path: ../1-3/FWLIB/inc/stm32f4xx_rng.h
+            - path: ../1-3/FWLIB/inc/stm32f4xx_rtc.h
+            - path: ../1-3/FWLIB/inc/stm32f4xx_sai.h
+            - path: ../1-3/FWLIB/inc/stm32f4xx_sdio.h
+            - path: ../1-3/FWLIB/inc/stm32f4xx_spi.h
+            - path: ../1-3/FWLIB/inc/stm32f4xx_syscfg.h
+            - path: ../1-3/FWLIB/inc/stm32f4xx_tim.h
+            - path: ../1-3/FWLIB/inc/stm32f4xx_usart.h
+            - path: ../1-3/FWLIB/inc/stm32f4xx_wwdg.h
+          folders: []
+    - name: SYSTEM
+      files:
+        - path: ../1-3/SYSTEM/delay/delay.c
+        - path: ../1-3/SYSTEM/sys/sys.c
+        - path: ../1-3/SYSTEM/usart/usart.c
+      folders: []
+    - name: FREERTOS
+      files: []
+      folders:
+        - name: INC
+          files:
+            - path: ../1-3/FREERTOS/FreeRTOSConfig.h
+            - path: ../1-3/FREERTOS/inc/atomic.h
+            - path: ../1-3/FREERTOS/inc/croutine.h
+            - path: ../1-3/FREERTOS/inc/deprecated_definitions.h
+            - path: ../1-3/FREERTOS/inc/event_groups.h
+            - path: ../1-3/FREERTOS/inc/FreeRTOS.h
+            - path: ../1-3/FREERTOS/inc/list.h
+            - path: ../1-3/FREERTOS/inc/message_buffer.h
+            - path: ../1-3/FREERTOS/inc/mpu_prototypes.h
+            - path: ../1-3/FREERTOS/inc/mpu_wrappers.h
+            - path: ../1-3/FREERTOS/inc/portable.h
+            - path: ../1-3/FREERTOS/inc/projdefs.h
+            - path: ../1-3/FREERTOS/inc/queue.h
+            - path: ../1-3/FREERTOS/inc/semphr.h
+            - path: ../1-3/FREERTOS/inc/stack_macros.h
+            - path: ../1-3/FREERTOS/inc/StackMacros.h
+            - path: ../1-3/FREERTOS/inc/stream_buffer.h
+            - path: ../1-3/FREERTOS/inc/task.h
+            - path: ../1-3/FREERTOS/inc/timers.h
+          folders: []
+        - name: SRC
+          files:
+            - path: ../1-3/FREERTOS/src/croutine.c
+            - path: ../1-3/FREERTOS/src/event_groups.c
+            - path: ../1-3/FREERTOS/src/list.c
+            - path: ../1-3/FREERTOS/src/queue.c
+            - path: ../1-3/FREERTOS/src/stream_buffer.c
+            - path: ../1-3/FREERTOS/src/tasks.c
+            - path: ../1-3/FREERTOS/src/timers.c
+          folders: []
+        - name: PORT
+          files:
+            - path: ../1-3/FREERTOS/port/heap_4.c
+            - path: ../1-3/FREERTOS/port/port.c
+          folders: []
+dependenceList: []
+outDir: build
+miscInfo:
+  uid: 0bd1534c5dffd7071c4b0c476a13d08d
+targets:
+  Temple:
+    cppPreprocessAttrs:
+      defineList:
+        - STM32F40_41xxx
+        - USE_STDPERIPH_DRIVER
+      incList:
+        - .
+        - ../1-3/CORE
+        - ../1-3/FWLIB/inc
+        - ../1-3/FWLIB/src
+        - ../1-3/USER
+        - ../1-3/SYSTEM/delay
+        - ../1-3/SYSTEM/sys
+        - ../1-3/SYSTEM/usart
+        - ../1-3/FREERTOS
+        - ../1-3/FREERTOS/inc
+        - ../1-3/FREERTOS/port
+        - ../1-3/FREERTOS/src
+        - .cmsis/include
+        - ../1-3/PROJECT/RTE/_Temple
+      libList: []
+    excludeList: []
+    settings:
+      debugger: cortex-debug
+    toolchain: AC5
+    toolchainConfigMap:
+      AC5:
+        archExtensions: ""
+        cpuType: Cortex-M4
+        floatingPointHardware: single
+        options:
+          version: 4
+          afterBuildTasks: []
+          asm-compiler:
+            defines: []
+          beforeBuildTasks: []
+          c/cpp-compiler:
+            CXX_FLAGS: --diag_suppress=1 --diag_suppress=1295
+            C_FLAGS: --diag_suppress=1 --diag_suppress=1295
+            c99-mode: true
+            one-elf-section-per-function: true
+            optimization: level-0
+            warnings: all-warnings
+          global:
+            output-debug-info: enable
+            use-microLIB: true
+          linker:
+            $outputTaskExcludes:
+              - .bin
+            output-format: elf
+            ro-base: "0x08000000"
+            rw-base: "0x20000000"
+            xo-base: ""
+        scatterFilePath: ""
+        storageLayout:
+          RAM:
+            - id: 1
+              isChecked: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              noInit: false
+              tag: RAM
+            - id: 2
+              isChecked: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              noInit: false
+              tag: RAM
+            - id: 3
+              isChecked: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              noInit: false
+              tag: RAM
+            - id: 1
+              isChecked: true
+              mem:
+                size: "0x20000"
+                startAddr: "0x20000000"
+              noInit: false
+              tag: IRAM
+            - id: 2
+              isChecked: false
+              mem:
+                size: "0x10000"
+                startAddr: "0x10000000"
+              noInit: false
+              tag: IRAM
+          ROM:
+            - id: 1
+              isChecked: false
+              isStartup: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              tag: ROM
+            - id: 2
+              isChecked: false
+              isStartup: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              tag: ROM
+            - id: 3
+              isChecked: false
+              isStartup: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              tag: ROM
+            - id: 1
+              isChecked: true
+              isStartup: true
+              mem:
+                size: "0x100000"
+                startAddr: "0x8000000"
+              tag: IROM
+            - id: 2
+              isChecked: false
+              isStartup: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              tag: IROM
+        useCustomScatterFile: false
+    uploadConfigMap:
+      JLink:
+        baseAddr: ""
+        bin: ""
+        cpuInfo:
+          cpuName: "null"
+          vendor: "null"
+        otherCmds: ""
+        proType: 1
+        speed: 8000
+      OpenOCD:
+        baseAddr: "0x08000000"
+        bin: ""
+        interface: stlink
+        target: stm32f4x
+    uploader: OpenOCD

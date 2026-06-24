@@ -1,0 +1,2 @@
+source D:/Claude/Carmer/04_uart1/build/bootloader/gdbinit/symbols
+source D:/Claude/Carmer/04_uart1/build/bootloader/gdbinit/connect
